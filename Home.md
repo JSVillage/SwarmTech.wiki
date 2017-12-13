@@ -1,5 +1,7 @@
 Welcome to the SwarmTech wiki!
 
+# [Contributing](contributing)
+
 # Tech we will be using
 (not tech we might maybe someday be eyeballing)
 
