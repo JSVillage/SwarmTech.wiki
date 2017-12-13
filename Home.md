@@ -2,7 +2,11 @@ Welcome to the SwarmTech wiki!
 
 # Contributing
 
-We aim to follow the [C4 standards](https://rfc.zeromq.org/spec:42/C4/) established by the 0mq community.  If you see some deviation, feel free to point it out to us on gitter.
+For the most part, we aim to follow the [C4 standards](https://rfc.zeromq.org/spec:42/C4/) established by the 0mq community.  One big exception is that we have decided to use MIT over GPL.  This was done in the belief that:
+
+> The largest community will favor the license that is most free.
+
+Are we wrong?  Feel free to chat with us on [gitter.im/JSVillage](https://gitter.im/JSVillage).
 
 # Tech we will be using
 (focus on tech that is viable for our team today - no vaporware)
