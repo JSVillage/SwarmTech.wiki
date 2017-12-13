@@ -1,9 +1,11 @@
 Welcome to the SwarmTech wiki!
 
-# [Contributing](contributing)
+# Contributing
+
+We aim to follow the [C4 standards](https://rfc.zeromq.org/spec:42/C4/) established by the 0mq community.  If you see some deviation, feel free to point it out to us on gitter.
 
 # Tech we will be using
-(not tech we might maybe someday be eyeballing)
+(focus on tech that is viable for our team today - no vaporware)
 
 ## Maps
 
